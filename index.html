@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Abegail.exe ♡</title>
+
+    <!-- Retro pixel fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+    <!-- Connect our CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="desktop">
+
+        <div class="game-window">
+
+            <!-- Retro window title bar -->
+            <div class="title-bar">
+                <span>♡ abegail.exe</span>
+
+                <div class="window-controls" aria-hidden="true">
+                    <span>_</span>
+                    <span>□</span>
+                    <span>×</span>
+                </div>
+            </div>
+
+            <!-- Opening screen -->
+            <section id="start-screen" class="screen">
+
+                <div class="sparkles">✧ ♡ ✧</div>
+
+                <img
+                    src="assets/images/heart.png"
+                    alt="Cute pixel heart"
+                    class="heart-mascot"
+                >
+
+                <h1>You've got mail!</h1>
+
+                <p class="recipient">To: Abegail ♡</p>
+
+                <p class="message">
+                    Dear Tumblr girl AKA Abegail Trish AKA Abby AKA baby,
+                    I made this stupid little game for you just because :p
+                    I hope you enjoy it's sillyness!
+                </p>
+
+                <button id="start-button" class="pixel-button">
+                    OPEN MESSAGE ♡
+                </button>
+
+                <p class="little-note">
+                    A little game made with love.
+                </p>
+
+            </section>
+
+
+<!-- Animated loading screen -->
+<section id="loading-screen" class="screen hidden">
+
+    <div class="sparkles">✧ ♡ ✧</div>
+
+    <img
+        src="assets/images/heart.png"
+        alt="Loading feelings"
+        class="heart-mascot loading-heart"
+    >
+
+    <h1>Initializing feelings...</h1>
+
+    <div class="loading-tasks">
+        <p class="loading-task">♡ Loading butterflies...</p>
+        <p class="loading-task">♡ Gathering courage...</p>
+        <p class="loading-task">♡ Thinking about Abegail...</p>
+        <p class="loading-task">♡ Preparing a very important question...</p>
+    </div>
+
+    <div class="progress-container">
+        <div id="progress-bar" class="progress-bar"></div>
+    </div>
+
+    <p id="progress-text">0%</p>
+
+    <p id="loading-message" class="little-note">
+        Please wait. Feelings are being processed...
+    </p>
+
+</section>
+
+<!-- The big question screen -->
+<section id="question-screen" class="screen hidden">
+
+    <div class="sparkles">✧ ♡ ✧</div>
+
+    <img
+        src="assets/images/heart.png"
+        alt="A little heart full of feelings"
+        class="heart-mascot question-heart"
+    >
+
+    <p class="question-intro">
+        A little question for our future...
+    </p>
+
+    <h1 class="big-question">
+        Abegail, PLEASE BE MINE SOMEDAY? LIKE PLS LOL. ♡
+    </h1>
+
+    <p id="reaction-message">
+        Choose wisely. ♡
+    </p>
+
+    <div class="answer-area" id="answer-area">
+
+        <button id="yes-button" class="pixel-button">
+            YES ♡
+        </button>
+
+        <button id="no-button" class="pixel-button no-button">
+            NO
+        </button>
+
+    </div>
+
+    <button id="later-button" class="later-button">
+        I need more time
+    </button>
+
+</section>
+
+
+<!-- Victory screen -->
+<section id="victory-screen" class="screen hidden">
+
+    <div class="sparkles">✧ ♡ ✧</div>
+
+    <div class="victory-hearts">
+        <img src="assets/images/heart.png" alt="Happy heart">
+        <img src="assets/images/heart.png" alt="Happy heart">
+    </div>
+
+    <p class="achievement-label">
+        ✧ SECRET ACHIEVEMENT ✧
+    </p>
+
+    <h1>ACHIEVEMENT UNLOCKED!</h1>
+
+    <p class="achievement-name">
+        The Great Someday ♡
+    </p>
+
+    <div class="player-details">
+        <p>PLAYER 1: Chad</p>
+        <p>PLAYER 2: Abegail</p>
+    </div>
+
+    <div class="quest-box">
+        <p>NEW QUEST UNLOCKED</p>
+        <h2>Making someday happen.</h2>
+    </div>
+
+    <p class="message">
+        Until then, let's enjoy getting to know
+        each other, one little moment at a time.
+    </p>
+
+    <button id="letter-button" class="pixel-button">
+        READ MY LETTER ♡
+    </button>
+
+    <p class="little-note">
+        To be continued...
+    </p>
+
+</section>
+
+<!-- Personal letter screen -->
+<section id="letter-screen" class="screen hidden">
+
+    <div class="sparkles">✧ ♡ ✧</div>
+
+    <h1>A letter for you</h1>
+
+    <div class="love-letter">
+
+       
+<div class="love-letter">
+
+    <p><strong>Dear Abby,</strong></p>
+
+    <p>
+        You're awesome and I'm awesome — we should
+        make more awesomeness together because we
+        owe it to the world to share how amazing
+        2 awesome individuals can be.
+    </p>
+
+    <p>
+        Your existence makes my heart melt!
+        You're funny without even trying and
+        you have a brain that's worth more than
+        gold and diamonds combined.
+    </p>
+
+    <p class="letter-signature">
+        Yours and yours and yours ONLY,<br><br>
+        Chadley Marié ♡
+    </p>
+
+</div>
+
+
+    <button class="pixel-button replay-button">
+        PLAY AGAIN
+    </button>
+
+    <p class="little-note">
+        End of game. Beginning of a possibility.
+    </p>
+
+</section>
+
+<!-- Alternative ending -->
+<section id="alternative-screen" class="screen hidden">
+
+    <img
+        src="assets/images/heart.png"
+        alt="A little pink heart"
+        class="heart-mascot"
+    >
+
+    <h1>That's okay, Abegail. ♡</h1>
+
+    <p id="alternative-message" class="message">
+        Good things take time.
+    </p>
+
+    <p class="message">
+        I hope this little game made you smile,
+        at the very least.
+    </p>
+
+    <button class="pixel-button replay-button">
+        BACK TO START
+    </button>
+
+</section>
+
+
+            <!-- Footer -->
+            <footer class="status-bar">
+                <span>Made by Chad, exclusively for Abegail.</span>
+                <button id="sound-toggle" class="sound-toggle">
+    ♫ SOUND: ON
+</button>
+
+<span>v1.0 ♡</span>
+            </footer>
+
+        </div>
+
+    </main>
+
+    <!-- Connect our JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
